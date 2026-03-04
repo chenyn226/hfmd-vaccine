@@ -1,1 +1,1 @@
-The simulated datasets for baseline and vaccination scenarios will be available soon.
+Code and simulated data will be made publicly available upon publication of the manuscript.
